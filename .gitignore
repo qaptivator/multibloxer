@@ -1,0 +1,14 @@
+# Binaries and executables
+*.exe
+*.o
+*.obj
+
+# Developer/Editor environments
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# prevent dumb people from doing dumb mistakes
+.env
